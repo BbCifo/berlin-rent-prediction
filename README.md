@@ -62,4 +62,4 @@ berlin-rent-prediction/
 ## Data sources
 
 - CorrieBar (2020). *Apartment rental offers in Germany*. Kaggle. https://www.kaggle.com/datasets/corrieaar/apartment-rental-offers-in-germany
-- Abgeordnetenhaus Berlin (2019). *Schriftliche Anfrage 18/20253*. Data: Amt für Statistik Berlin-Brandenburg. https://pardok.parlament-berlin.de/star
+- Abgeordnetenhaus Berlin (2019). *Schriftliche Anfrage 18/20253*. Data: Amt für Statistik Berlin-Brandenburg. [https://pardok.parlament-berlin.de/star](https://pardok.parlament-berlin.de/starweb/adis/citat/VT/18/SchrAnfr/s18-20253.pdf)
