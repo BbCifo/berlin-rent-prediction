@@ -7,7 +7,7 @@ Predicting the rent per m² of flats in Berlin with machine learning.
 **Module:** M516 Business Project in Big Data & AI, GISMA University of Applied Sciences  
 
 **Live app:** https://berlin-rent-estimator.streamlit.app/  
-**Video demo:** coming soon  
+**Video demo:** https://www.youtube.com/watch?v=jqqPXWJlBuk  
 
 ## Project overview
 
