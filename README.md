@@ -63,3 +63,28 @@ berlin-rent-prediction/
 
 - CorrieBar (2020). *Apartment rental offers in Germany*. Kaggle. https://www.kaggle.com/datasets/corrieaar/apartment-rental-offers-in-germany
 - Abgeordnetenhaus Berlin (2019). *Schriftliche Anfrage 18/20253*. Data: Amt für Statistik Berlin-Brandenburg. [https://pardok.parlament-berlin.de/star](https://pardok.parlament-berlin.de/starweb/adis/citat/VT/18/SchrAnfr/s18-20253.pdf)
+
+## How to run
+
+**The app**
+
+Python 3.13 is needed, because the model was saved with this version.
+
+```
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+**The notebooks**
+
+The notebooks were written in Google Colab and read the files from Google Drive.
+1. Copy this repository to Google Drive as `MyDrive/berlin-rent-prediction`.
+2. Download `immo_data.csv` from Kaggle and put it in `data/raw/`.
+3. Run `01_data_exploration.ipynb` and then `02_modelling.ipynb`.
+
+## Limitations
+
+- The data only covers 2018 to 2020, so the app shows rent levels from that time, not today's rents.
+- The prices are asking rents from online listings, not the rents people really pay.
+- The Berlin rent cap (Mietendeckel) started in February 2020 and may have changed which flats were listed in the test period.
+- Expensive flats in central districts are the hardest to predict, because the listing data does not show things like a luxury interior.
